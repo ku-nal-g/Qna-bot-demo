@@ -1,0 +1,34 @@
+.botmsg {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: .7rem;
+    width: 100%;
+}
+
+.botmsg_div {
+    text-align: right;
+    /* direction: rtl;
+    unicode-bidi: bidi-override; */
+    padding: .9rem 1.2rem;
+    border: 1px solid #DDDDDD;
+    border-left: 5px solid #000000;
+    border-radius: 6px;
+    white-space: wrap;
+    margin: 0;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #292929;
+}
+
+@media screen and (max-width:450px) {
+    .botmsg {
+        gap: 0.5rem;
+        max-width: 90%;
+    }
+
+    .botmsg_div {
+        padding: 0.6rem .5rem;
+    }
+}

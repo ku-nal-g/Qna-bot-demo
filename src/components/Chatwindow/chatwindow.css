@@ -1,0 +1,141 @@
+.dropdownfile {
+  width: 100%;
+  border-radius: 8px;
+  /* border: 1px solid #e3e3e3; */
+  background-color: #ffffff;
+  height: calc(100vh - 93px);
+}
+.dropdown_head_ing {
+  color: #242424;
+  font-family: "Source Sans Pro";
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 2px;
+  border-bottom: 1px solid #E5E5E5;
+  background: #EFEFEF;
+}
+.file_input {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.chatwindow_pdf_main {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  /* background-color: #fafafa; */
+}
+.chatwindow_main {
+  display: flex;
+  flex-direction: column;
+  margin-right: 5.5rem;
+  margin-left: 5.5rem;
+  gap: 10px;
+  height: 85%;
+  overflow-y: scroll;
+  padding-top: 20px;
+}
+.chatwindow_main::-webkit-scrollbar {
+  width: 5px;
+}
+.chatwindow_user_msg {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: flex-end;
+}
+.chatwindow_bot_msg {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: flex-start;
+}
+.chatwindow_input {
+  position: absolute;
+  bottom: 15px;
+  width: 75%;
+  /* margin-left: 15px; */
+  display: flex;
+  border-radius: 8px !important;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0rem 1rem;
+  background: #F9F9F9;
+  border: 1px solid #d9dadc;
+  /* border-radius: 4px; */
+  box-shadow: 5px 3px 10px 5px #F9F9F9;
+}
+.chatwindow_input:hover {
+  border: 1px solid #892245;
+}
+.chatwindow_input_search {
+  width: 98%;
+  background-color: #F9F9F9;
+  padding: 0.7rem 0.5rem;
+  border: none;
+  outline: none;
+}
+.chat_window_buttons_mic_send_upload{
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+  align-items: center;
+}
+.chatwindow_input_btn {
+  border: none;
+  background: none;
+  outline: none;
+}
+.select_language{
+  width: 70px;
+  border: none;
+  border:1px solid #e73131;
+  color: #e73131 ;
+  padding: 4px;
+  font-size: 11px;
+  border-radius: 3px;
+  outline: none;
+}
+
+@media screen and (max-width: 450px) {
+  .chatwindow {
+    padding: 32px 32px 24px;
+  }
+  .chatwindow_pdf {
+    flex-direction: column;
+    height: fit-content;
+  }
+}
+
+
+
+.mic-button{
+  background-color: transparent;
+  border: none;
+  border-left: 1px solid #e73131;
+}
+
+.show-first-time{
+  position: absolute;
+  top: 10px;
+  left: 40%;
+}
+.genterating-text-btn{
+  border-radius: 4px;
+  border: 1px solid #D9DADC;
+  background: #FFF;
+  padding: 10px;
+  color: #000;
+  font-size: 14px;
+  font-weight: 400;
+  width: 150px;
+}

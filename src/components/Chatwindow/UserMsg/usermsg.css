@@ -1,0 +1,42 @@
+.usermsg {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 0.6rem;
+    width: fit-content;
+    max-width: 80%;
+}
+
+.usermsg_img {
+    background: #000000;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.usermsg_para {
+    text-align: right;
+    /* direction: rtl;
+    unicode-bidi: bidi-override; */
+    padding: .9rem 1.2rem;
+    border: 1px solid #DDDDDD;
+    /* background: #eeeeee; */
+    border-right: 5px solid #892245;
+    border-radius: 6px;
+    white-space: wrap;
+    margin: 0;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #292929;
+}
+
+@media screen and (max-width:450px) {
+    .usermsg {
+        gap: .4rem;
+        max-width: 90%;
+    }
+
+    .usermsg_para {
+        padding: 0.6rem .5rem;
+    }
+}

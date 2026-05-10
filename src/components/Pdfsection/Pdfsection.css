@@ -1,0 +1,152 @@
+.main-section {
+  height: calc(100vh - 50px);
+}
+
+.view-json-extracted {
+  border: none;
+  outline: none;
+  background-color: #601F2E;
+  border-radius: 4px;
+  color: white;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+}
+
+.summary-btn {
+  border: 1px solid #601F2E;
+  outline: none;
+  border-radius: 4px;
+  color: #601F2E;
+  padding: 8px 12px;
+  font-size: 0.8rem;
+}
+
+.modal-body {
+  height: 70vh;
+  overflow: auto;
+  direction: rtl;
+}
+
+.modal-title {
+  font-size: 1.2rem !important;
+  color: #262626 !important;
+  font-weight: 600 !important;
+}
+
+.left {
+  width: 30%;
+  background-color: #8F1733;
+}
+
+.middle {
+  width: 15%;
+  /* background-color: #cccccc; */
+  overflow-y: auto;
+  height: 100%;
+}
+
+.middle-div {
+  /* height: 100%; */
+  background-color: aqua;
+}
+
+.search-box {
+  background-color: #601F2E;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  padding: 5px 40px 5px;
+}
+
+.search-box::placeholder {
+  color: white;
+  opacity: 1;
+}
+
+.searching {
+  position: absolute;
+  left: 2.2rem;
+  margin-top: .4rem;
+}
+
+.pdfs-div {
+  height: 15%;
+  background-color: #F4F4F4;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.scrolling {
+  overflow-y: auto;
+  height: 100%;
+}
+
+.scrolling::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrolling {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E7E8EA;
+  border-radius: 7px;
+}
+
+.right {
+  width: 70%;
+  overflow-y: auto;
+  height: 100%;
+  background-color: #F9F8F8;
+}
+
+.pdf-view {
+  height: 84%;
+  overflow: auto;
+  /* background-color: #8F1733; */
+}
+
+.zoom {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  cursor: pointer;
+}
+
+.space {
+  white-space: wrap;
+}
+
+.loader {
+  display: inline-block;
+  border: 3px solid #f3f3f3;
+  /* Light grey */
+  border-top: 3px solid #3498db;
+  /* Blue */
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 2s linear infinite;
+  margin-right: 10px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

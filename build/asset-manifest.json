@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.8afbd292.css",
+    "main.js": "/static/js/main.556d0bef.js",
+    "static/js/787.e8c60b6f.chunk.js": "/static/js/787.e8c60b6f.chunk.js",
+    "static/media/profile.svg": "/static/media/profile.2b19ed6e64d16099b1c4ad645c7f1fac.svg",
+    "static/media/logos.svg": "/static/media/logos.0dc1d0974ead0e8cae0d45c541c3b3ce.svg",
+    "static/media/pdf.svg": "/static/media/pdf.0ab76677b5538ce2ff839f721e924c38.svg",
+    "static/media/Group1.svg": "/static/media/Group1.b6b61d8ba162a3c3b8a65df1554a9314.svg",
+    "static/media/groupbot.svg": "/static/media/groupbot.078e0c4818d849d754abbe3b56a2eabf.svg",
+    "static/media/answer.svg": "/static/media/answer.bbeaff5cfdd34c4e59bd8a12a8b68425.svg",
+    "static/media/zoom2.svg": "/static/media/zoom2.d450052568dc40da25a5d4077bcca592.svg",
+    "static/media/send1.svg": "/static/media/send1.1f6c3a796e933357122a8d660cec5a3a.svg",
+    "static/media/zoom1.svg": "/static/media/zoom1.49f64c809efa922f8ebf7401c2db710c.svg",
+    "index.html": "/index.html",
+    "static/media/searching.svg": "/static/media/searching.c359c4be11166c332ef16f8ccf7822c9.svg",
+    "static/media/q.svg": "/static/media/q.405734d076d7ea3a665202c2600efda5.svg",
+    "main.8afbd292.css.map": "/static/css/main.8afbd292.css.map",
+    "main.556d0bef.js.map": "/static/js/main.556d0bef.js.map",
+    "787.e8c60b6f.chunk.js.map": "/static/js/787.e8c60b6f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8afbd292.css",
+    "static/js/main.556d0bef.js"
+  ]
+}

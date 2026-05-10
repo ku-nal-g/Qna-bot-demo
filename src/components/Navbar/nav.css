@@ -1,0 +1,40 @@
+.navbar_bar {
+  height: 50px;
+  border-bottom: 1px solid #d9dadc;
+  /* border-radius: 4px; */
+  box-shadow: 0px 0px 2px rgba(79, 94, 113, 0.12);
+}
+.active{
+  border-bottom: 2px solid #892245;
+  cursor: pointer;
+  color: #892245;
+}
+
+.qna_section_nav_link {
+  border-radius: 54px;
+  background: #f0f0ea;
+  color: #ee3727;
+  font-family: "Source Sans Pro";
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  height: fit-content;
+}
+.nav_head_ing {
+  color: #101010;
+  font-family: "Source Sans Pro";
+  font-size: 20px;
+  color: #d9dadc;
+  font-weight: 500;
+}
+
+.nav_span_text {
+  font-family: "Source Sans Pro";
+  font-size: 22px;
+  color: #f7f7f7;
+  font-weight: 500;
+}
+
+.user_name_log{
+  font-size: 13px;
+}
